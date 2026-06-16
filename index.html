@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>THE DEGH | Rewa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--gold:#d4a037;
+--gold-light:#f5d06f;
+--maroon:#3c0f15;
+--dark:#090909;
+--card:#111111;
+--text:#ffffff;
+--muted:#bdbdbd;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:var(--dark);
+color:white;
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:999;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:22px 8%;
+
+background:rgba(0,0,0,.75);
+backdrop-filter:blur(14px);
+
+border-bottom:1px solid rgba(212,160,55,.15);
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:32px;
+font-weight:800;
+color:var(--gold);
+letter-spacing:2px;
+}
+
+.nav-links{
+display:flex;
+gap:35px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.nav-links a:hover{
+color:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+
+display:flex;
+align-items:center;
+
+padding:0 8%;
+
+background:
+linear-gradient(
+rgba(0,0,0,.70),
+rgba(0,0,0,.85)
+),
+
+url('https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?q=80&w=1800');
+
+background-size:cover;
+background-position:center;
+position:relative;
+}
+
+.hero-content{
+max-width:750px;
+}
+
+.hero-tag{
+
+display:inline-block;
+
+padding:12px 22px;
+
+border:1px solid rgba(212,160,55,.35);
+
+background:rgba(212,160,55,.08);
+
+border-radius:50px;
+
+color:var(--gold-light);
+
+margin-bottom:25px;
+}
+
+.hero h1{
+
+font-family:'Cinzel',serif;
+
+font-size:85px;
+
+line-height:1.05;
+
+margin-bottom:25px;
+}
+
+.hero h1 span{
+color:var(--gold);
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:1.9;
+
+color:#d0d0d0;
+
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.btn{
+
+padding:16px 34px;
+
+border:none;
+
+border-radius:40px;
+
+cursor:pointer;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.4s;
+}
+
+.btn-primary{
+background:var(--gold);
+color:black;
+}
+
+.btn-primary:hover{
+transform:translateY(-5px);
+}
+
+.btn-outline{
+
+border:2px solid var(--gold);
+
+background:transparent;
+
+color:white;
+}
+
+.btn-outline:hover{
+background:var(--gold);
+color:black;
+}
+
+/* FLOATING CARD */
+
+.hero-card{
+
+position:absolute;
+
+right:8%;
+
+bottom:80px;
+
+width:330px;
+
+background:rgba(17,17,17,.92);
+
+padding:30px;
+
+border-radius:25px;
+
+border:1px solid rgba(212,160,55,.15);
+}
+
+.hero-card h3{
+color:var(--gold);
+margin-bottom:18px;
+font-family:'Cinzel',serif;
+}
+
+.info-row{
+display:flex;
+justify-content:space-between;
+margin-bottom:12px;
+font-size:14px;
+}
+
+/* SECTION */
+
+.section{
+padding:110px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title h2{
+
+font-family:'Cinzel',serif;
+
+font-size:55px;
+}
+
+.section-title span{
+color:var(--gold);
+}
+
+.section-title p{
+color:var(--muted);
+margin-top:15px;
+}
+
+/* SPECIALTIES */
+
+.special-grid{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+}
+
+.special-card{
+
+background:var(--card);
+
+padding:35px;
+
+border-radius:25px;
+
+text-align:center;
+
+border:1px solid rgba(212,160,55,.1);
+
+transition:.4s;
+}
+
+.special-card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.special-icon{
+font-size:42px;
+margin-bottom:18px;
+}
+
+.special-card h3{
+margin-bottom:12px;
+font-family:'Cinzel',serif;
+}
+
+.special-card p{
+font-size:14px;
+line-height:1.8;
+color:#cfcfcf;
+}
+
+/* FEATURE SHOWCASE */
+
+.degh-showcase{
+
+margin-top:80px;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+align-items:center;
+}
+
+.degh-showcase img{
+
+width:100%;
+
+height:550px;
+
+object-fit:cover;
+
+border-radius:30px;
+}
+
+.showcase-content h2{
+
+font-family:'Cinzel',serif;
+
+font-size:58px;
+
+line-height:1.1;
+
+margin-bottom:25px;
+}
+
+.showcase-content h2 span{
+color:var(--gold);
+}
+
+.showcase-content p{
+
+line-height:2;
+
+color:#d4d4d4;
+
+margin-bottom:30px;
+}
+
+.price-highlight{
+
+font-size:55px;
+
+font-weight:800;
+
+color:var(--gold);
+
+margin-bottom:25px;
+}
+
+/* STATS */
+
+.stats{
+
+margin-top:90px;
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+}
+
+.stat{
+
+background:#101010;
+
+padding:35px;
+
+border-radius:20px;
+
+text-align:center;
+}
+
+.stat h3{
+font-size:48px;
+color:var(--gold);
+}
+
+.stat p{
+color:#cfcfcf;
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+.special-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.stats{
+grid-template-columns:repeat(2,1fr);
+}
+
+.degh-showcase{
+grid-template-columns:1fr;
+}
+
+.hero-card{
+display:none;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+text-align:center;
+justify-content:center;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.special-grid{
+grid-template-columns:1fr;
+}
+
+.stats{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+.section-title h2{
+font-size:38px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+THE DEGH
+</div>
+
+<div class="nav-links">
+<a href="#home">Home</a>
+<a href="#special">Speciality</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="hero-tag">
+Royal Mughlai Cuisine • Rewa
+</div>
+
+<h1>
+THE TASTE OF
+<span>ROYAL DEGH</span>
+</h1>
+
+<p>
+Authentic Mughlai flavors, aromatic biryanis,
+succulent kebabs, rich curries and traditional
+tandoori delights prepared with heritage recipes.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn btn-primary">
+Explore Menu
+</a>
+
+<a href="tel:09685607590" class="btn btn-outline">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-card">
+
+<h3>Restaurant Details</h3>
+
+<div class="info-row">
+<span>Location</span>
+<span>Rewa</span>
+</div>
+
+<div class="info-row">
+<span>Cuisine</span>
+<span>Mughlai</span>
+</div>
+
+<div class="info-row">
+<span>Phone</span>
+<span>09685607590</span>
+</div>
+
+<div class="info-row">
+<span>Service</span>
+<span>Dine-In & Takeaway</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="special">
+
+<div class="section-title">
+
+<h2>
+Our <span>Signature Experience</span>
+</h2>
+
+<p>
+Crafted for biryani lovers, kebab enthusiasts and food connoisseurs.
+</p>
+
+</div>
+
+<div class="special-grid">
+
+<div class="special-card">
+<div class="special-icon">🍛</div>
+<h3>Royal Biryani</h3>
+<p>Slow-cooked aromatic biryanis with authentic spices.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">🔥</div>
+<h3>Tandoor Special</h3>
+<p>Freshly grilled tandoori delights from clay ovens.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">🍗</div>
+<h3>Kebab Collection</h3>
+<p>Juicy kebabs marinated with secret Mughlai recipes.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">👑</div>
+<h3>Royal Curries</h3>
+<p>Traditional gravies inspired by royal kitchens.</p>
+</div>
+
+</div>
+
+<div class="degh-showcase">
+
+<img src="https://images.unsplash.com/photo-1701579231305-d84d8af9a3fd?q=80&w=1600">
+
+<div class="showcase-content">
+
+<h2>
+THE DEGH'S
+<span>SIGNATURE BIRYANI</span>
+</h2>
+
+<p>
+Prepared with fragrant basmati rice, premium spices,
+and slow-cooked techniques that preserve the authentic
+flavors of traditional Mughlai cuisine.
+</p>
+
+<div class="price-highlight">
+Starting ₹149
+</div>
+
+<a href="#menu" class="btn btn-primary">
+View Menu
+</a>
+
+</div>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h3>50+</h3>
+<p>Menu Items</p>
+</div>
+
+<div class="stat">
+<h3>4.7★</h3>
+<p>Customer Rating</p>
+</div>
+
+<div class="stat">
+<h3>7 Days</h3>
+<p>Open Weekly</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>Fresh Ingredients</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 2 STARTS HERE -->
+<section class="section" id="menu">
+
+<div class="section-title">
+<h2>Royal <span>Menu</span></h2>
+<p>
+Authentic Mughlai Delicacies • Biryani • Kebab • Tandoor • Curry
+</p>
+</div>
+
+<div class="search-wrapper">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search biryani, kebab, curry..."
+>
+
+</div>
+
+<div class="menu-tabs">
+
+<button class="tab-btn active" data-filter="all">All</button>
+
+<button class="tab-btn" data-filter="biryani">Biryani</button>
+
+<button class="tab-btn" data-filter="kebab">Kebab</button>
+
+<button class="tab-btn" data-filter="tandoor">Tandoor</button>
+
+<button class="tab-btn" data-filter="curry">Curries</button>
+
+<button class="tab-btn" data-filter="bread">Bread</button>
+
+<button class="tab-btn" data-filter="rice">Rice</button>
+
+<button class="tab-btn" data-filter="egg">Egg</button>
+
+</div>
+
+<div class="menu-container">
+
+<!-- BIRYANI -->
+
+<div class="menu-item biryani">
+<h3>Chicken Biryani</h3>
+<span>₹149</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Chicken Dum Biryani</h3>
+<span>₹179</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Chicken Special Biryani</h3>
+<span>₹199</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Mutton Biryani</h3>
+<span>₹249</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Mutton Dum Biryani</h3>
+<span>₹279</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Egg Biryani</h3>
+<span>₹129</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Paneer Biryani</h3>
+<span>₹139</span>
+</div>
+
+<div class="menu-item biryani">
+<h3>Veg Biryani</h3>
+<span>₹119</span>
+</div>
+
+<!-- KEBABS -->
+
+<div class="menu-item kebab">
+<h3>Chicken Seekh Kebab</h3>
+<span>₹179</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Mutton Seekh Kebab</h3>
+<span>₹249</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Chicken Tikka</h3>
+<span>₹199</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Chicken Malai Tikka</h3>
+<span>₹229</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Chicken Afghani Kebab</h3>
+<span>₹249</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Chicken Reshmi Kebab</h3>
+<span>₹239</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Mutton Boti Kebab</h3>
+<span>₹299</span>
+</div>
+
+<div class="menu-item kebab">
+<h3>Shami Kebab</h3>
+<span>₹229</span>
+</div>
+
+<!-- TANDOOR -->
+
+<div class="menu-item tandoor">
+<h3>Chicken Tangdi</h3>
+<span>₹179</span>
+</div>
+
+<div class="menu-item tandoor">
+<h3>Chicken Tandoori Half</h3>
+<span>₹249</span>
+</div>
+
+<div class="menu-item tandoor">
+<h3>Chicken Tandoori Full</h3>
+<span>₹449</span>
+</div>
+
+<div class="menu-item tandoor">
+<h3>Chicken Barra</h3>
+<span>₹229</span>
+</div>
+
+<div class="menu-item tandoor">
+<h3>Tandoori Wings</h3>
+<span>₹199</span>
+</div>
+
+<div class="menu-item tandoor">
+<h3>Grilled Chicken</h3>
+<span>₹249</span>
+</div>
+
+<!-- CURRIES -->
+
+<div class="menu-item curry">
+<h3>Chicken Curry</h3>
+<span>₹199</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Chicken Masala</h3>
+<span>₹229</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Chicken Kadai</h3>
+<span>₹249</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Chicken Handi</h3>
+<span>₹269</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Chicken Mughlai</h3>
+<span>₹279</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Mutton Curry</h3>
+<span>₹299</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Mutton Bhuna</h3>
+<span>₹329</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Mutton Rogan Josh</h3>
+<span>₹349</span>
+</div>
+
+<div class="menu-item curry">
+<h3>Paneer Butter Masala</h3>
+<span>₹189</span>
+</div>
+
+<!-- EGG -->
+
+<div class="menu-item egg">
+<h3>Egg Curry</h3>
+<span>₹129</span>
+</div>
+
+<div class="menu-item egg">
+<h3>Egg Masala</h3>
+<span>₹139</span>
+</div>
+
+<div class="menu-item egg">
+<h3>Boiled Egg Fry</h3>
+<span>₹119</span>
+</div>
+
+<div class="menu-item egg">
+<h3>Egg Bhurji</h3>
+<span>₹129</span>
+</div>
+
+<!-- RICE -->
+
+<div class="menu-item rice">
+<h3>Plain Rice</h3>
+<span>₹79</span>
+</div>
+
+<div class="menu-item rice">
+<h3>Jeera Rice</h3>
+<span>₹99</span>
+</div>
+
+<div class="menu-item rice">
+<h3>Steamed Rice</h3>
+<span>₹89</span>
+</div>
+
+<div class="menu-item rice">
+<h3>Chicken Fried Rice</h3>
+<span>₹179</span>
+</div>
+
+<div class="menu-item rice">
+<h3>Egg Fried Rice</h3>
+<span>₹149</span>
+</div>
+
+<!-- BREAD -->
+
+<div class="menu-item bread">
+<h3>Tandoori Roti</h3>
+<span>₹20</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Butter Roti</h3>
+<span>₹25</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Naan</h3>
+<span>₹35</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Butter Naan</h3>
+<span>₹45</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Garlic Naan</h3>
+<span>₹55</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Lachha Paratha</h3>
+<span>₹50</span>
+</div>
+
+<div class="menu-item bread">
+<h3>Rumali Roti</h3>
+<span>₹30</span>
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.search-wrapper{
+max-width:700px;
+margin:auto;
+margin-bottom:35px;
+}
+
+.search-wrapper input{
+width:100%;
+padding:18px;
+background:#111;
+border:1px solid rgba(212,160,55,.15);
+border-radius:60px;
+color:white;
+outline:none;
+font-size:16px;
+}
+
+.menu-tabs{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:12px;
+margin-bottom:50px;
+}
+
+.tab-btn{
+padding:12px 22px;
+background:#111;
+border:none;
+border-radius:40px;
+color:white;
+cursor:pointer;
+font-weight:600;
+}
+
+.tab-btn.active{
+background:var(--gold);
+color:black;
+}
+
+.menu-container{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.menu-item{
+background:#111;
+padding:20px 25px;
+border-radius:18px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border:1px solid rgba(212,160,55,.08);
+transition:.3s;
+}
+
+.menu-item:hover{
+border-color:var(--gold);
+transform:translateX(8px);
+}
+
+.menu-item h3{
+font-size:16px;
+font-weight:600;
+}
+
+.menu-item span{
+font-size:20px;
+font-weight:700;
+color:var(--gold);
+}
+
+@media(max-width:768px){
+
+.menu-container{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+<section class="section">
+
+<div class="section-title">
+<h2>Chef's <span>Recommendations</span></h2>
+<p>Most Loved Dishes At THE DEGH</p>
+</div>
+
+<div class="special-grid">
+
+<div class="special-card">
+<div class="special-icon">🍛</div>
+<h3>Chicken Dum Biryani</h3>
+<p>Slow-cooked aromatic biryani with signature spices.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">🍗</div>
+<h3>Chicken Tandoori</h3>
+<p>Classic clay oven grilled chicken.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">🔥</div>
+<h3>Mutton Rogan Josh</h3>
+<p>Traditional rich Mughlai preparation.</p>
+</div>
+
+<div class="special-card">
+<div class="special-icon">👑</div>
+<h3>Chicken Afghani Kebab</h3>
+<p>Creamy and flavorful premium kebab.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 3 STARTS HERE -->
+<section class="section" id="contact">
+
+<div class="section-title">
+<h2>Visit <span>THE DEGH</span></h2>
+<p>Authentic Mughlai Dining Experience in Rewa</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+
+<div class="contact-icon">📍</div>
+
+<h3>Address</h3>
+
+<p>
+Collectrate Road,<br>
+Khanna Chauraha,<br>
+In Front of SBI Main Branch,<br>
+Rewa, Madhya Pradesh 486001
+</p>
+
+</div>
+
+<div class="contact-card">
+
+<div class="contact-icon">📞</div>
+
+<h3>Phone Number</h3>
+
+<p>
+09685607590
+</p>
+
+<a href="tel:09685607590" class="contact-btn">
+Call Restaurant
+</a>
+
+</div>
+
+<div class="contact-card">
+
+<div class="contact-icon">🕒</div>
+
+<h3>Opening Hours</h3>
+
+<p>
+Monday - Sunday<br>
+11:00 AM - 11:00 PM
+</p>
+
+</div>
+
+</div>
+
+<div class="map-box">
+
+<iframe
+src="https://maps.google.com/maps?q=Khanna%20Chauraha%20Rewa&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-content">
+
+<h2>THE DEGH</h2>
+
+<p>
+Traditional Mughlai Cuisine • Biryani • Kebabs • Tandoor • Curries
+</p>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+<a href="#special">Speciality</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</div>
+
+<div class="copyright">
+© 2025 THE DEGH • All Rights Reserved
+</div>
+
+</footer>
+
+<a href="tel:09685607590" class="floating-call">
+📞
+</a>
+
+<style>
+
+/* CONTACT */
+
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+margin-bottom:50px;
+}
+
+.contact-card{
+background:#111;
+padding:40px;
+border-radius:25px;
+text-align:center;
+border:1px solid rgba(212,160,55,.1);
+transition:.4s;
+}
+
+.contact-card:hover{
+transform:translateY(-10px);
+border-color:var(--gold);
+}
+
+.contact-icon{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.contact-card h3{
+font-family:'Cinzel',serif;
+margin-bottom:15px;
+color:var(--gold);
+}
+
+.contact-card p{
+line-height:1.8;
+color:#d4d4d4;
+}
+
+.contact-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:var(--gold);
+color:black;
+text-decoration:none;
+font-weight:700;
+border-radius:40px;
+}
+
+.map-box{
+height:500px;
+overflow:hidden;
+border-radius:30px;
+}
+
+.map-box iframe{
+width:100%;
+height:100%;
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#050505;
+padding:80px 8% 30px;
+margin-top:100px;
+border-top:1px solid rgba(212,160,55,.1);
+}
+
+.footer-content{
+text-align:center;
+}
+
+.footer-content h2{
+font-family:'Cinzel',serif;
+font-size:42px;
+color:var(--gold);
+margin-bottom:15px;
+}
+
+.footer-content p{
+color:#bdbdbd;
+margin-bottom:30px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.footer-links a{
+color:white;
+text-decoration:none;
+}
+
+.footer-links a:hover{
+color:var(--gold);
+}
+
+.copyright{
+text-align:center;
+margin-top:40px;
+color:#888;
+}
+
+/* FLOATING CALL */
+
+.floating-call{
+position:fixed;
+right:25px;
+bottom:25px;
+width:70px;
+height:70px;
+background:var(--gold);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 15px 35px rgba(212,160,55,.35);
+z-index:999;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+@media(max-width:900px){
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+<script>
+
+/* SEARCH */
+
+const searchInput =
+document.getElementById("searchInput");
+
+if(searchInput){
+
+searchInput.addEventListener("keyup",()=>{
+
+const value =
+searchInput.value.toLowerCase();
+
+document.querySelectorAll(".menu-item")
+.forEach(item=>{
+
+const text =
+item.innerText.toLowerCase();
+
+if(text.includes(value)){
+
+item.style.display="flex";
+
+}else{
+
+item.style.display="none";
+
+}
+
+});
+
+});
+
+}
+
+/* FILTERS */
+
+const buttons =
+document.querySelectorAll(".tab-btn");
+
+const menuItems =
+document.querySelectorAll(".menu-item");
+
+buttons.forEach(button=>{
+
+button.addEventListener("click",()=>{
+
+buttons.forEach(btn=>
+btn.classList.remove("active")
+);
+
+button.classList.add("active");
+
+const filter =
+button.dataset.filter;
+
+menuItems.forEach(item=>{
+
+if(filter==="all"){
+
+item.style.display="flex";
+
+}
+else{
+
+if(item.classList.contains(filter)){
+
+item.style.display="flex";
+
+}
+else{
+
+item.style.display="none";
+
+}
+
+}
+
+});
+
+});
+
+});
+
+/* SCROLL REVEAL */
+
+const observer =
+new IntersectionObserver(
+
+(entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.style.opacity="1";
+entry.target.style.transform="translateY(0)";
+
+}
+
+});
+
+},
+
+{
+threshold:.1
+}
+
+);
+
+document.querySelectorAll(
+".special-card,.menu-item,.contact-card,.stat"
+)
+.forEach(el=>{
+
+el.style.opacity="0";
+el.style.transform="translateY(60px)";
+el.style.transition=".8s ease";
+
+observer.observe(el);
+
+});
+
+/* NAV SHADOW */
+
+window.addEventListener("scroll",()=>{
+
+const nav =
+document.querySelector(".navbar");
+
+if(window.scrollY > 30){
+
+nav.style.boxShadow =
+"0 15px 35px rgba(0,0,0,.5)";
+
+}else{
+
+nav.style.boxShadow="none";
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
